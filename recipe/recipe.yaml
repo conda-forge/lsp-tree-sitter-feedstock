@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.20"
+  version: "0.2.21"
 
 package:
   name: lsp-tree-sitter
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/l/lsp-tree-sitter/lsp_tree_sitter-${{ version }}.tar.gz
-  sha256: f73907eac662cfc8ac613f75ffd4d3a9b568dded324963373800ce1a1be2a143
+  sha256: e4e737be39bf7abcc0e870a100294d0ace40be81ee5b8d27005b1d0c9936ae93
 
 build:
   number: 0
